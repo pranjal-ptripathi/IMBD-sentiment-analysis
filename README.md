@@ -31,14 +31,8 @@ A Transformer encoder built from scratch in PyTorch (no `nn.MultiheadAttention`)
 - Vocabulary built only on the training split to avoid data leakage
 - Split: 72% train, 8% validation, 20% test (stratified)
 
-## Results
 
-| Metric | Score |
-|---|---|
-| Test Accuracy | XX.XX% |
-| Test F1 | XX.XX% |
 
-Replace the values above with the numbers printed by your run.
 
 ## Setup and Usage
 
